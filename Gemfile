@@ -11,7 +11,7 @@ gem "puma", ">= 5.0"
 gem "graphql", "~> 2.3"
 
 # Authentication
-gem "bcrypt", "~> 3.1.7"
+gem "bcrypt", "~> 3.1.21"
 gem "jwt"
 
 # CORS (Cross-Origin Resource Sharing for React Native)
