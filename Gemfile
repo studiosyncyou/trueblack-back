@@ -8,7 +8,7 @@ gem "pg", "~> 1.1"
 gem "puma", ">= 5.0"
 
 # GraphQL
-gem "graphql", "~> 2.3"
+gem "graphql", "~> 2.5"
 
 # Authentication
 gem "bcrypt", "~> 3.1.7"
